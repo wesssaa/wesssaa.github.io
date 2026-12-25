@@ -34,6 +34,7 @@
 <div class="hero">
 <nav class="bar wrap" aria-label="Main">
 <a class="name" href="/"><img src="/botw-switch-coop/icon.svg" alt="" width="32" height="32">BotW Switch Co-op</a>
+<a class="laadknop" href="https://github.com/wesssaa/botw-switch-coop/releases/latest">Download</a>
 <button class="menuknop" type="button" popovertarget="menu">Menu</button>
 <ul id="menu" popover>
 <li><a href="/botw-switch-coop/">Home</a></li>
@@ -41,7 +42,9 @@
 <li><a href="/botw-switch-coop/troubleshooting.html">Troubleshooting</a></li>
 <li><a href="/botw-switch-coop/faq.html">FAQ</a></li>
 <li><a href="/botw-switch-coop/botw-multiplayer-switch.html">Compare mods</a></li>
+<li><a href="/botw-switch-coop/versions.html">What’s new</a></li>
 <li><a href="https://github.com/wesssaa/botw-switch-coop">GitHub</a></li>
+<li class="alleen-klein"><a href="/botw-switch-coop/zelda-samen-spelen.html" lang="nl" hreflang="nl">Nederlands</a></li>
 </ul>
 </nav>
 <svg class="pins" viewBox="0 0 480 330" aria-hidden="true" focusable="false">
@@ -73,6 +76,8 @@
 <div><dt><a href="/botw-switch-coop/troubleshooting.html">Troubleshooting</a></dt><dd>For when your friend can’t connect or the game doesn’t start.</dd></div>
 <div><dt><a href="/botw-switch-coop/faq.html">FAQ</a></dt><dd>Short answers about consoles, emulators, saves and safety.</dd></div>
 <div><dt><a href="/botw-switch-coop/botw-multiplayer-switch.html">Compare mods</a></dt><dd>Seven multiplayer mods side by side, for Switch, Wii U and PC.</dd></div>
+<div><dt><a href="/botw-switch-coop/versions.html">What’s new</a></dt><dd>What changed in each version, and how to update.</dd></div>
+<div><dt><a href="/botw-switch-coop/zelda-samen-spelen.html" lang="nl" hreflang="nl">Nederlands</a></dt><dd lang="nl">Korte uitleg over samen spelen, in het Nederlands.</dd></div>
 <div><dt><a href="https://github.com/wesssaa/botw-switch-coop">GitHub</a></dt><dd>The source code, all releases and the place to report a problem.</dd></div>
 </dl>
 <p class="after soft"><strong>We do not support piracy.</strong> Please buy the game. We don’t share the game, updates, firmware or keys, and we don’t help you find them.</p>
@@ -90,7 +95,9 @@
 <li><a href="/botw-switch-coop/troubleshooting.html">Troubleshooting</a></li>
 <li><a href="/botw-switch-coop/faq.html">FAQ</a></li>
 <li><a href="/botw-switch-coop/botw-multiplayer-switch.html">Compare mods</a></li>
+<li><a href="/botw-switch-coop/versions.html">What’s new</a></li>
 <li><a href="https://github.com/wesssaa/botw-switch-coop">GitHub</a></li>
+<li><a href="/botw-switch-coop/zelda-samen-spelen.html" lang="nl" hreflang="nl">Nederlands</a></li>
 <li><a href="https://github.com/wesssaa/botw-switch-coop/issues">Report a problem</a></li>
 <li><a href="https://github.com/wesssaa/botw-switch-coop/blob/main/PRIVACY.md">Privacy</a></li>
 <li><a href="https://github.com/wesssaa/botw-switch-coop/blob/main/DISCLAIMER.md">Disclaimer</a></li>
@@ -117,6 +124,7 @@ function fold() {
 }
 function toHash() {
   const el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (el && el.closest("details")) { el.closest("details").open = true; el.scrollIntoView(); }
   const b = el && el.matches(".qa > h3") && el.querySelector(".vouw");
   if (b && b.getAttribute("aria-expanded") === "false") { b.click(); el.scrollIntoView(); }
 }
